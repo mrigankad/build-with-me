@@ -28,7 +28,7 @@ DB = HERE / "echo_v1.db"              # long term memory, survives restarts
 DOCS = HERE / "docs"                  # drop your own .md or .txt files here
 HISTORY = 12                          # messages sent back to the model each turn (keeps it cheap)
 
-SYSTEM = "You are Echo, a friendly assistant. Use tools when they help. Use the documents when the question is about them. Keep answers short and do not use emojis."
+SYSTEM = "You are Echo, a friendly assistant. Use tools when they help. You are the assistant for Echo Cafe. For any question about the cafe (hours, refunds, Wi-Fi, loyalty, staff rules), call search_docs first and answer only from what it returns. Keep answers short and do not use emojis."
 
 # ---------- memory: SQLite, one row per message ----------
 db = sqlite3.connect(DB)
