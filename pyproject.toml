@@ -7,4 +7,5 @@ dependencies = [
   "python-dotenv>=1.0",
   "langchain-openai>=0.3",
   "langchain-core>=0.3",
+  "httpx>=0.29.0",
 ]

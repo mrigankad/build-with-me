@@ -31,7 +31,7 @@ uv run 01-chatbot/chat.py
 | 2 | Dec 2 | [01-chatbot](01-chatbot) | A chatbot in 30 lines | OpenAI SDK | ✅ |
 | 3 | Dec 3 | [02-personality](02-personality) | A personality and rules | LangChain | ✅ |
 | 4 | Dec 4 | [03-memory](03-memory) | Memory that survives a restart | LangChain + SQLite | ✅ |
-| 5 | Dec 5 | 04-tools | Tools it can call | Function calling | soon |
+| 5 | Dec 5 | [04-tools](04-tools) | Tools it can call | Function calling | ✅ |
 | 6 | Dec 6 | 05-rag | Knows your documents | LlamaIndex | soon |
 | 7 | Dec 7 | 06-voice | A voice | Pipecat | soon |
 | 8 | Dec 8 | 07-vision | Eyes | Multimodal input | soon |
