@@ -34,7 +34,7 @@ uv run 01-chatbot/chat.py
 | 5 | Dec 5 | [04-tools](04-tools) | Tools it can call | Function calling | ✅ |
 | 6 | Dec 6 | [05-rag](05-rag) | Knows your documents | LlamaIndex | ✅ |
 | 7 | Dec 7 | [06-voice](06-voice) | A voice | Web Speech API + FastAPI | ✅ |
-| 8 | Dec 8 | 07-vision | Eyes | Multimodal input | soon |
+| 8 | Dec 8 | [07-vision](07-vision) | Eyes | Multimodal input | ✅ |
 | 9 | Dec 9 | 08-planning | Plans its own steps | LangGraph | soon |
 | 10 | Dec 10 | 09-mcp | Plugs into any app | MCP SDK | soon |
 | 11 | Dec 11 | 10-team | A team of helpers | CrewAI | soon |
