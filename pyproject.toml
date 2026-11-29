@@ -1,0 +1,10 @@
+[project]
+name = "build-with-me"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.50",
+  "python-dotenv>=1.0",
+  "langchain-openai>=0.3",
+  "langchain-core>=0.3",
+]
