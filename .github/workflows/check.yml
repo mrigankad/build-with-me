@@ -1,0 +1,14 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Every episode compiles and imports
+        run: |
+          for f in $(git ls-files '*.py'); do uv run python -m py_compile "$f"; done
+      - name: Lint
+        run: uvx ruff check --select E9,F63,F7,F82 .
