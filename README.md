@@ -35,29 +35,29 @@ uv run 01-chatbot/chat.py
 | 6 | Dec 6 | [05-rag](05-rag) | Knows your documents | LlamaIndex | ✅ |
 | 7 | Dec 7 | [06-voice](06-voice) | A voice | Web Speech API + FastAPI | ✅ |
 | 8 | Dec 8 | [07-vision](07-vision) | Eyes | Multimodal input | ✅ |
-| 9 | Dec 9 | 08-planning | Plans its own steps | LangGraph | soon |
-| 10 | Dec 10 | 09-mcp | Plugs into any app | MCP SDK | soon |
-| 11 | Dec 11 | 10-team | A team of helpers | CrewAI | soon |
-| 12 | Dec 12 | 11-evals | Tested | promptfoo | soon |
-| 13 | Dec 13 | 12-web | On the web | FastAPI + Vercel AI SDK | soon |
-| 14 | Dec 14 | 13-tracing | Watched and costed | Langfuse | soon |
-| 15 | Dec 15 | 14-structured | Clean structured answers | Pydantic AI | soon |
-| 16 | Dec 16 | 15-dspy | Prompts that improve themselves | DSPy | soon |
-| 17 | Dec 17 | 16-search | Search over a big library | Haystack | soon |
-| 18 | Dec 18 | 17-code-agent | Writes and runs code | smolagents | soon |
-| 19 | Dec 19 | 18-typescript | Echo in TypeScript | Mastra | soon |
+| 9 | Dec 9 | [08-planning](08-planning) | Plans its own steps | LangGraph | ✅ |
+| 10 | Dec 10 | [09-mcp](09-mcp) | Plugs into any app | MCP SDK | ✅ |
+| 11 | Dec 11 | [10-team](10-team) | A team of helpers | CrewAI | ✅ |
+| 12 | Dec 12 | [11-evals](11-evals) | Tested | Python eval runner + LLM judge | ✅ |
+| 13 | Dec 13 | [12-web](12-web) | On the web | FastAPI streaming | ✅ |
+| 14 | Dec 14 | [13-tracing](13-tracing) | Watched and costed | Langfuse | ✅ |
+| 15 | Dec 15 | [14-structured](14-structured) | Clean structured answers | Pydantic AI | ✅ |
+| 16 | Dec 16 | [15-dspy](15-dspy) | Prompts that improve themselves | DSPy | ✅ |
+| 17 | Dec 17 | [16-search](16-search) | Search over a big library | Haystack | ✅ |
+| 18 | Dec 18 | [17-code-agent](17-code-agent) | Writes and runs code | smolagents | ✅ |
+| 19 | Dec 19 | [18-typescript](18-typescript) | Echo in TypeScript | Mastra | ✅ |
 | 20 | Dec 20 | 19-handoffs | Hands off between agents | OpenAI Agents SDK | soon |
 | 21 | Dec 21 | 20-adk | Google's agent kit | Google ADK | soon |
 | 22 | Dec 22 | 21-debate | Agents that debate | AutoGen | soon |
-| 23 | Dec 23 | 22-office | Office helper | Semantic Kernel | soon |
-| 24 | Dec 24 | 23-agno | Fast agent with memory and tools | Agno | soon |
-| 25 | Dec 25 | 24-no-code | No code version | n8n | soon |
-| 26 | Dec 26 | 25-phone | Takes phone calls | LiveKit Agents or Pipecat | soon |
-| 27 | Dec 27 | 26-browser | Browses the web | browser-use | soon |
-| 28 | Dec 28 | 27-guardrails | Safe from prompt injection | Guardrails | soon |
-| 29 | Dec 29 | 28-background | Works while you sleep | Scheduled agent | soon |
-| 30 | Dec 30 | 29-finetune | Its own small model | Unsloth on free Colab | soon |
-| 31 | Dec 31 | 30-recap | Echo v1: what you built | Recap | soon |
+| 23 | Dec 23 | [22-office](22-office) | Office helper | Semantic Kernel | ✅ |
+| 24 | Dec 24 | [23-agno](23-agno) | Fast agent with memory and tools | Agno | ✅ |
+| 25 | Dec 25 | [24-no-code](24-no-code) | No code version | n8n | ✅ |
+| 26 | Dec 26 | [25-phone](25-phone) | Takes phone calls | LiveKit Agents or Pipecat | ✅ |
+| 27 | Dec 27 | [26-browser](26-browser) | Browses the web | browser-use | ✅ |
+| 28 | Dec 28 | [27-guardrails](27-guardrails) | Safe from prompt injection | Guardrails | ✅ |
+| 29 | Dec 29 | [28-background](28-background) | Works while you sleep | Scheduled agent | ✅ |
+| 30 | Dec 30 | [29-finetune](29-finetune) | Its own small model | Unsloth on free Colab | ✅ |
+| 31 | Dec 31 | [30-recap](30-recap) | Echo v1: what you built | Recap | ✅ |
 
 New episodes land daily at 10:00 AM IST. ⭐ Star the repo to get them.
 
