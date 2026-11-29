@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Echo · voice</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+       background:radial-gradient(ellipse at 50% 120%,#ff5a1f55,#121212 60%);color:#fff4ec;font-family:system-ui,sans-serif}
+  button{width:140px;height:140px;border-radius:50%;border:0;background:#ff5a1f;color:#fff;font-size:18px;font-weight:600;
+         cursor:pointer;box-shadow:0 0 60px #ff5a1f88;transition:transform .2s}
+  button.listening{animation:pulse 1s infinite}
+  @keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 90px #ff5a1fcc}}
+  #log{width:min(560px,90vw);display:flex;flex-direction:column;gap:10px}
+  .you,.echo{padding:12px 16px;border-radius:18px;max-width:80%}
+  .you{align-self:flex-end;background:#ff5a1f}.echo{align-self:flex-start;background:#2a2a2a}
+  #status{opacity:.7}
+</style></head>
+<body>
+  <button id="talk">Hold to talk</button>
+  <div id="status">Press and hold, speak, then let go.</div>
+  <div id="log"></div>
+<script>
+const btn = document.getElementById('talk'), log = document.getElementById('log'), status = document.getElementById('status');
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!SR) status.textContent = 'Speech recognition needs Chrome or Edge.';
+const rec = SR ? new SR() : null;
+if (rec) { rec.lang = 'en-IN'; rec.interimResults = false; }
+
+function bubble(text, who){ const d=document.createElement('div'); d.className=who; d.textContent=text; log.appendChild(d); }
+
+// 1. Ears: the browser turns your speech into text
+btn.onpointerdown = () => { if (!rec) return; speechSynthesis.cancel(); rec.start(); btn.classList.add('listening'); status.textContent='Listening...'; };
+btn.onpointerup   = () => { if (!rec) return; rec.stop(); btn.classList.remove('listening'); };
+
+rec && (rec.onresult = async (e) => {
+  const text = e.results[0][0].transcript;
+  bubble(text, 'you'); status.textContent = 'Thinking...';
+  // 2. Brain: Python sends the text to the model
+  const r = await fetch('/chat', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({text})});
+  const {answer} = await r.json();
+  bubble(answer, 'echo'); status.textContent = 'Speaking...';
+  // 3. Mouth: the browser reads the answer aloud
+  const u = new SpeechSynthesisUtterance(answer); u.rate = 1.05;
+  u.onend = () => status.textContent = 'Press and hold, speak, then let go.';
+  speechSynthesis.speak(u);
+});
+</script></body></html>

@@ -33,7 +33,7 @@ uv run 01-chatbot/chat.py
 | 4 | Dec 4 | [03-memory](03-memory) | Memory that survives a restart | LangChain + SQLite | ✅ |
 | 5 | Dec 5 | [04-tools](04-tools) | Tools it can call | Function calling | ✅ |
 | 6 | Dec 6 | [05-rag](05-rag) | Knows your documents | LlamaIndex | ✅ |
-| 7 | Dec 7 | 06-voice | A voice | Pipecat | soon |
+| 7 | Dec 7 | [06-voice](06-voice) | A voice | Web Speech API + FastAPI | ✅ |
 | 8 | Dec 8 | 07-vision | Eyes | Multimodal input | soon |
 | 9 | Dec 9 | 08-planning | Plans its own steps | LangGraph | soon |
 | 10 | Dec 10 | 09-mcp | Plugs into any app | MCP SDK | soon |
@@ -52,7 +52,7 @@ uv run 01-chatbot/chat.py
 | 23 | Dec 23 | 22-office | Office helper | Semantic Kernel | soon |
 | 24 | Dec 24 | 23-agno | Fast agent with memory and tools | Agno | soon |
 | 25 | Dec 25 | 24-no-code | No code version | n8n | soon |
-| 26 | Dec 26 | 25-phone | Takes phone calls | LiveKit Agents | soon |
+| 26 | Dec 26 | 25-phone | Takes phone calls | LiveKit Agents or Pipecat | soon |
 | 27 | Dec 27 | 26-browser | Browses the web | browser-use | soon |
 | 28 | Dec 28 | 27-guardrails | Safe from prompt injection | Guardrails | soon |
 | 29 | Dec 29 | 28-background | Works while you sleep | Scheduled agent | soon |
