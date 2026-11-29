@@ -13,7 +13,7 @@ Every episode is a runnable folder and uses a different framework, so you meet t
 
 ## Run any episode
 ```bash
-git clone <this repo> && cd build-with-me
+git clone https://github.com/mrigankad/build-with-me && cd build-with-me
 cp .env.example .env        # then fill in ONE provider
 uv sync                     # or: pip install -e .
 uv run 01-chatbot/chat.py
