@@ -54,7 +54,7 @@ class CallBrain:
         self.history.append({"role": "user", "content": caller_text})
         # system prompt + the last N turns
         messages = self.history[:1] + self.history[1:][-MAX_TURNS_KEPT:]
-        reply = self.client.chat.completions.create(model=self.model, messages=messages, max_tokens=200)
+        reply = self.client.chat.completions.create(model=self.model, messages=messages, max_tokens=600)
         answer = (reply.choices[0].message.content or "").strip()
         self.history.append({"role": "assistant", "content": answer})
         return answer
