@@ -1,0 +1,16 @@
+{
+  "name": "echo-typescript",
+  "private": true,
+  "type": "module",
+  "description": "Build with Me day 19: Echo in TypeScript with Mastra",
+  "scripts": {
+    "start": "tsx echo.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.86.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0"
+  }
+}
